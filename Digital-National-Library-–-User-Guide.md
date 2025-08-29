@@ -1,6 +1,6 @@
 ## Table of Contents
 - [Overview](#overview)  
-- [Workflow Summary](#workflow-summary)  
+- [ User Guide](# User Guide)  
 - [1️⃣ Upload Content](#1️⃣-upload-content)  
 - [2️⃣ Search Content](#2️⃣-search-content)  
 - [3️⃣ Click Preview](#3️⃣-click-preview)  
@@ -10,7 +10,7 @@
 
 ## Overview
 This page describes the **core workflows** of the Digital National Library platform, showing how **user actions** interact with **services and AI components**. The system is designed to be **modular, scalable, and event-driven**, supporting content upload, search, preview, and personalized recommendations.
-#  Digital National Library – User Guide
+#  User Guide
 
 ## 1️⃣ Upload Content
 
