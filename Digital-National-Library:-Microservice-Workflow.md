@@ -1,14 +1,12 @@
 
 
-
 ## Table of Contents
-
-* [[Overview](https://chatgpt.com/?temporary-chat=true#overview)](#overview)
-* [[Workflow Summary](https://chatgpt.com/?temporary-chat=true#workflow-summary)](#workflow-summary)
-* [[1️⃣ Publish Event](https://chatgpt.com/?temporary-chat=true#1%EF%B8%8F%E2%83%A3-publish-event)](#1️⃣-publish-event)
-* [[2️⃣ Route Event](https://chatgpt.com/?temporary-chat=true#2%EF%B8%8F%E2%83%A3-route-event)](#2️⃣-route-event)
-* [[3️⃣ Consume Event](https://chatgpt.com/?temporary-chat=true#3%EF%B8%8F%E2%83%A3-consume-event)](#3️⃣-consume-event)
-* [[Visual Diagram](https://chatgpt.com/?temporary-chat=true#visual-diagram)](#visual-diagram)
+- [Overview](#overview)
+- [Workflow Summary](#workflow-summary)
+- [1️⃣ Publish Event](#1️⃣-publish-event)
+- [2️⃣ Route Event](#2️⃣-route-event)
+- [3️⃣ Consume Event](#3️⃣-consume-event)
+- [Visual Diagram](#visual-diagram)
 
 ## Overview
 
