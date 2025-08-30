@@ -1,4 +1,6 @@
 
+<img width="1024" height="1536" alt="Microservice Architecture with RabbitMQ Flow" src="https://github.com/user-attachments/assets/010502ee-fe42-4362-aeb4-fd86ba9d276f" />
+<img width="1024" height="1536" alt="Microservice Architecture with RabbitMQ Flow" src="https://github.com/user-attachments/assets/f6969502-bc30-4d0b-a8ae-a7726221a93b" />
 
 ## Table of Contents
 - [Overview](#overview)
