@@ -1,18 +1,3 @@
-Absolutely! We can create **two separate documentations** for your GitHub Wiki:
-
-1. **User Documentation** – simplified, language-agnostic, high-level, with a Table of Contents.
-2. **Developer Documentation** – detailed, code-focused, showing how the library is implemented and used in microservices.
-
-I’ll provide both in **Markdown format** ready for GitHub Wiki.
-
----
-
-# **1️⃣ User Documentation (Simplified)**
-
-**File:** `UserDocumentation.md`
-
-````markdown
-# DigitalLibraryMessageBus (TabbiqMQ) – User Guide
 
 ## Table of Contents
 1. [Overview](#overview)
